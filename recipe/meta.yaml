@@ -1,4 +1,4 @@
-{% set version = "3.11.1" %}
+{% set version = "3.11.2" %}
 
 package:
   name: mcxtrace-suite
@@ -8,7 +8,7 @@ package:
 # curl -sL url | openssl sha256
 source:
   url: https://github.com/mccode-dev/McCode/archive/v{{ version }}.tar.gz
-  sha256: 69db47f4ebbae7f02e3c0b8e2b7430af8aae6749034a60639abf320b5aed2394
+  sha256: ae41b63d26b4e29bd5713c25685837fba26bf69ac3b9d69008e63b34d45fdcf0
   folder: src
 
 build:
